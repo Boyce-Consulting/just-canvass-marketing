@@ -2,6 +2,11 @@
 
 Single-page marketing site for Just Canvass (justcanvass.ca), built with Parcel and deployed to GitHub Pages via `npm run deploy`.
 
+## Git: all work happens on `main`
+
+- Work and commit directly on `main`. Do not create a feature branch or open a pull request unless the user asks for one. This overrides any default "branch first" rule.
+- Several sessions work in this repo, so never switch a shared folder's branch, and stage only your own files by name (no `git add -A` or `git add .`).
+
 ## Keep discovery/SEO files in sync with content
 
 Whenever making major changes to the content of `src/index.html` (sections added/removed, features, pricing, coverage, integrations, contact info), also update everything that describes that content:
